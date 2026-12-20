@@ -1,4 +1,4 @@
-FROM arm64v8/openjdk:11.0.7-jdk-slim-buster
+FROM arm64v8/openjdk:11.0.16-jdk-slim-buster
 
 LABEL maintainer "Juan Martinez <arcangelo@gmail.com>"
 LABEL Description="Hadoop docker image" Version="3.1.3"
